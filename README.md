@@ -1,3 +1,4 @@
 # wasay
 this is my first reposiory
-other = Qazi Abdul Wasay
+<br>
+Auther - Qazi Abdul Wasay
